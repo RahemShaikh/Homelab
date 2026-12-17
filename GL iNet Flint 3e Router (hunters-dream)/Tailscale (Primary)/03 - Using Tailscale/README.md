@@ -22,19 +22,14 @@ The **Connected** status tells me both devices were online. In this case, my pc 
 
 ## Verification
 
+| Tailscale Connected Over 5G | Remote Router Access |
+| :---: | :---: |
+| <img src="../Images/vpn_connected.png" width="250" /> | <img src="../Images/router_test.png" width="250" /> |
 
-### Testing the Subnet Route
-
-
-### Testing the Exit Node
-
-
-| Exit Node Selection | Expected Public IPv4 Address |
-|---|---|
-| None | |
-| `hunters-dream` | |
+The iPhone was disconnected from the local Wi-Fi network and connected to Tailscale over 5G. Successful access to the router's administration interface confirmed that subnet routing was functioning correctly.
 
 ## What I Learned
 
-- How to identify my router and Windows PC in the Machines list.
 - Where to find each device's Tailscale version and connection status.
+- Tailscale virtual IP and Subnetted IP are interchangable 
+- Tailscale can also point to my pihole DNS
