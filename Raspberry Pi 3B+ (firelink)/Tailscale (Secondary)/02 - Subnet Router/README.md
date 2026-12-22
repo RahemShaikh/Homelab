@@ -31,7 +31,7 @@ Since, mine was disabled initially, I had to run the command:
 echo 'net.ipv4.ip_forward = 1' | sudo tee -a /etc/sysctl.d/99-tailscale.conf
 ```
 
-[IPv4 Forwading](../Images/ipv4_forwarding.png)
+![IPv4 Forwading](../Images/ipv4_forwarding.png)
 
 ## Advertising the LAN Subnet
 
@@ -45,7 +45,7 @@ This tells Tailscale that `firelink` can route traffic to my home network. The `
 
 ## Route Approval
 
-[Route Approval](../Images/route_approval.png)
+![Route Approval](../Images/route_approval.png)
 
 ### Testing Failover
 
